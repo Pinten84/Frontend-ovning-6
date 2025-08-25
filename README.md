@@ -1,46 +1,40 @@
-# Getting Started with Create React App
+# React Media Player
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+In this exercise you will create a media player using React and TypeScript.
 
-## Available Scripts
+## Instructions
 
-In the project directory, you can run:
+The point of this exercise is to create this media player with as many valid components as possible, just to get comfortable working with a React mindset. Look at the images that are available in the assets folder and derive from there what components you will need.
 
-### `npm start`
+Use flexbox or grid for layout and material icons for icons. Colors, fonts and backgrounds are something that you are free to choose on your own. It doesn't even have to display music, it could be movies as well. The images are just suggestions. Use them as a base for your UI.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in the browser.
+**Remember**, this is not a application to play actual media files. It's just a presentation application that displays images and icons and so on.
 
-The page will reload if you make edits.\
-You will also see any lint errors in the console.
+### Requirements
 
-### `npm test`
+- Usage of TypeScript is mandatory.
+- At least eight different pieces of media content must be visible.
+- Make the application responsive.
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## Google fonts & Material Icons
 
-### `npm run build`
+This is the link to Google fonts: [Google Fonts](https://fonts.google.com/).
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+This is the link to Material icons: [Material Icons](https://fonts.google.com/icons)
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+Material Icons are applied to your application by adding this link to your `<head>` element:
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+```html
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet" />
+```
 
-### `npm run eject`
+Then it's used like this inside your components:
 
-**Note: this is a one-way operation. Once you `eject`, you can’t go back!**
+```html
+<span className="material-symbols-outlined"> play_arrow </span>
+```
 
-If you aren’t satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+The "play-arrow" can of course be change to any other text belonging to an icon.
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you’re on your own.
-
-You don’t have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn’t feel obligated to use this feature. However we understand that this tool wouldn’t be useful if you couldn’t customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
+### Screenshot 
+<figure><img src='./assets/desktop-mode.png'></figure>

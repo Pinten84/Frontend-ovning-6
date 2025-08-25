@@ -1,0 +1,20 @@
+.playlist {
+  background: #181d23;
+  color: #fff;
+  width: 290px;
+  min-width: 180px;
+  padding: 0.7rem 0.2rem 0.7rem 0.7rem;
+  border-radius: 0 24px 24px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  box-shadow: 2px 0 12px rgba(0,0,0,0.10);
+}
+.playlist h2 {
+  display: none;
+}
+.playlist-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}

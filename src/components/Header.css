@@ -1,0 +1,25 @@
+.header {
+  width: 100%;
+  background: #232a36;
+  color: #fff;
+  padding: 0.5rem 0 0.5rem 0;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.header-content {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+.header h1 {
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin: 0;
+  letter-spacing: 0.5px;
+}
+.logo {
+  font-size: 2rem;
+  color: #ff9800;
+}
